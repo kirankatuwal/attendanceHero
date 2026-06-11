@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669275107393",
+    "project_id": "attendacehero",
+    "storage_bucket": "attendacehero.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669275107393:android:21457e63d66d31dce956c0",
+        "android_client_info": {
+          "package_name": "com.kiran.attendancehero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVjIhxpwKi_pQcKvgg4PKOlXAVDy69fSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
